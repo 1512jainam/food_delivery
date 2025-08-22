@@ -1,0 +1,229 @@
+.my-orders {
+    margin: 120px auto;
+    animation: fadeIn 0.8s ease;
+}
+
+.my-orders h2 {
+    color: var(--text-primary);
+    font-size: 2.5rem;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: var(--spacing-xxl);
+}
+
+.loading-container,
+.error-container,
+.empty-orders {
+    text-align: center;
+    padding: var(--spacing-xxl);
+    background: var(--bg-secondary);
+    border-radius: var(--radius-lg);
+    margin: var(--spacing-xxl) 0;
+}
+
+.loading-container p,
+.error-container p,
+.empty-orders p {
+    color: var(--text-secondary);
+    font-size: 1.1rem;
+    margin-top: var(--spacing-md);
+}
+
+.error-container button {
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    padding: var(--spacing-md) var(--spacing-xl);
+    border-radius: var(--radius-md);
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: var(--spacing-lg);
+    transition: var(--transition-normal);
+}
+
+.error-container button:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-medium);
+}
+
+.empty-orders img {
+    width: 80px;
+    height: 80px;
+    margin-bottom: var(--spacing-lg);
+    opacity: 0.6;
+}
+
+.empty-orders h3 {
+    color: var(--text-primary);
+    margin-bottom: var(--spacing-md);
+    font-size: 1.5rem;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: var(--spacing-xl);
+}
+
+.my-orders-order {
+    background: var(--bg-primary);
+    padding: var(--spacing-xl);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-light);
+    transition: var(--transition-normal);
+    border: 2px solid transparent;
+}
+
+.my-orders-order:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-medium);
+    border-color: var(--primary-color);
+}
+
+.my-orders-order img {
+    width: 60px;
+    height: 60px;
+    margin-bottom: var(--spacing-lg);
+    opacity: 0.7;
+}
+
+.order-items {
+    color: var(--text-primary);
+    font-weight: 500;
+    margin-bottom: var(--spacing-md);
+    line-height: 1.5;
+    font-size: 1rem;
+}
+
+.order-amount {
+    color: var(--primary-color);
+    font-weight: 600;
+    font-size: 1.2rem;
+    margin-bottom: var(--spacing-sm);
+}
+
+.order-count {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    margin-bottom: var(--spacing-sm);
+}
+
+.order-status {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    margin-bottom: var(--spacing-lg);
+}
+
+.status-dot {
+    color: var(--primary-color);
+    font-size: 1.2rem;
+}
+
+.status-pending {
+    color: #F39C12;
+}
+
+.status-confirmed {
+    color: #3498DB;
+}
+
+.status-preparing {
+    color: #9B59B6;
+}
+
+.status-out-for-delivery {
+    color: #E67E22;
+}
+
+.status-delivered {
+    color: #27AE60;
+}
+
+.status-cancelled {
+    color: #E74C3C;
+}
+
+.track-btn {
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    padding: var(--spacing-sm) var(--spacing-lg);
+    border-radius: var(--radius-md);
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition-normal);
+    width: 100%;
+}
+
+.track-btn:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-medium);
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    .container {
+        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+        gap: var(--spacing-lg);
+    }
+}
+
+@media (max-width: 768px) {
+    .my-orders {
+        margin: 80px auto;
+    }
+    
+    .my-orders h2 {
+        font-size: 2rem;
+        margin-bottom: var(--spacing-xl);
+    }
+    
+    .container {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-md);
+    }
+    
+    .my-orders-order {
+        padding: var(--spacing-lg);
+    }
+    
+    .loading-container,
+    .error-container,
+    .empty-orders {
+        padding: var(--spacing-xl);
+        margin: var(--spacing-xl) 0;
+    }
+}
+
+@media (max-width: 576px) {
+    .my-orders h2 {
+        font-size: 1.8rem;
+        margin-bottom: var(--spacing-lg);
+    }
+    
+    .my-orders-order {
+        padding: var(--spacing-md);
+    }
+    
+    .my-orders-order img {
+        width: 50px;
+        height: 50px;
+        margin-bottom: var(--spacing-md);
+    }
+    
+    .order-items {
+        font-size: 0.9rem;
+    }
+    
+    .order-amount {
+        font-size: 1.1rem;
+    }
+    
+    .track-btn {
+        padding: var(--spacing-sm);
+        font-size: 14px;
+    }
+}

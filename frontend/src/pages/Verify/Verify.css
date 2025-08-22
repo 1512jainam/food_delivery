@@ -1,0 +1,116 @@
+.verify {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: var(--bg-secondary);
+    animation: fadeIn 0.5s ease;
+}
+
+.verify-content {
+    text-align: center;
+    background: var(--bg-primary);
+    padding: var(--spacing-xxl);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-heavy);
+    max-width: 500px;
+    width: 90%;
+}
+
+.verify-content h2 {
+    color: var(--text-primary);
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: var(--spacing-lg);
+}
+
+.verify-content p {
+    color: var(--text-secondary);
+    font-size: 1.1rem;
+    margin-bottom: var(--spacing-lg);
+}
+
+.spinner {
+    width: 60px;
+    height: 60px;
+    border: 6px solid var(--border-light);
+    border-top: 6px solid var(--primary-color);
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: 0 auto var(--spacing-lg);
+}
+
+.verify-error {
+    text-align: center;
+    background: var(--bg-primary);
+    padding: var(--spacing-xxl);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-heavy);
+    max-width: 500px;
+    width: 90%;
+    border: 2px solid #E74C3C;
+}
+
+.verify-error h2 {
+    color: #E74C3C;
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: var(--spacing-lg);
+}
+
+.verify-error p {
+    color: var(--text-secondary);
+    font-size: 1.1rem;
+    margin-bottom: var(--spacing-md);
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .verify-content,
+    .verify-error {
+        padding: var(--spacing-xl);
+        width: 95%;
+    }
+    
+    .verify-content h2,
+    .verify-error h2 {
+        font-size: 1.8rem;
+    }
+    
+    .verify-content p,
+    .verify-error p {
+        font-size: 1rem;
+    }
+    
+    .spinner {
+        width: 50px;
+        height: 50px;
+        border-width: 5px;
+    }
+}
+
+@media (max-width: 576px) {
+    .verify-content,
+    .verify-error {
+        padding: var(--spacing-lg);
+        width: 100%;
+        margin: var(--spacing-md);
+        border-radius: var(--radius-lg);
+    }
+    
+    .verify-content h2,
+    .verify-error h2 {
+        font-size: 1.6rem;
+    }
+    
+    .spinner {
+        width: 40px;
+        height: 40px;
+        border-width: 4px;
+    }
+}
